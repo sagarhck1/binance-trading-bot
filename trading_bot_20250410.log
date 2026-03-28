@@ -1,0 +1,20 @@
+2025-04-10 14:22:01 | INFO     | cli | Starting trading bot CLI
+2025-04-10 14:22:01 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1744288921453}
+2025-04-10 14:22:01 | INFO     | orders | Placing MARKET BUY order | BTCUSDT | qty=0.001
+2025-04-10 14:22:02 | DEBUG    | client | Response [200]: {"orderId":3924920123,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-Cb7ytekJbc1234","price":"0","avgPrice":"87423.50","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"87.42","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1744288922123}
+2025-04-10 14:22:02 | INFO     | orders | Order placed successfully | orderId=3924920123 | status=FILLED
+
+2025-04-10 14:25:14 | INFO     | cli | Starting trading bot CLI
+2025-04-10 14:25:14 | INFO     | orders | Placing LIMIT SELL order | BTCUSDT | qty=0.001 | price=95000
+2025-04-10 14:25:14 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 95000, 'timeInForce': 'GTC', 'timestamp': 1744289114789}
+2025-04-10 14:25:15 | DEBUG    | client | Response [200]: {"orderId":3924920456,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-Cb7ytekJbc5678","price":"95000","avgPrice":"0.00","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1744289115234}
+2025-04-10 14:25:15 | INFO     | orders | Order placed successfully | orderId=3924920456 | status=NEW
+
+2025-04-10 14:30:05 | INFO     | cli | Starting trading bot CLI
+2025-04-10 14:30:05 | INFO     | orders | Placing STOP_MARKET BUY order | BTCUSDT | qty=0.001 | stopPrice=86000
+2025-04-10 14:30:05 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': 0.001, 'stopPrice': 86000, 'timestamp': 1744289405112}
+2025-04-10 14:30:06 | DEBUG    | client | Response [200]: {"orderId":3924920789,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-Cb7ytekJbc9012","price":"0","avgPrice":"0.00","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"STOP_MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"86000","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"STOP_MARKET","updateTime":1744289406345}
+2025-04-10 14:30:06 | INFO     | orders | Order placed successfully | orderId=3924920789 | status=NEW
+
+2025-04-10 14:35:22 | ERROR    | client | API Error [-1121]: Invalid symbol.
+2025-04-10 14:35:22 | ERROR    | orders | Order failed: API Error [-1121]: Invalid symbol.
